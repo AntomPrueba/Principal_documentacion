@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Creando un boton </title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .boton{
+        background: grey;
+        padding: 5px 10px;
+        border: none;
+        margin-top: 100px;
+        margin-left: 100px;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <main>
+        <center><h1>Login en Facebook</h1></center> 
+        <hr style="width:90%;height:2px;background: grey;">
+        <button class="boton" id="pressBtn"> Enviar a faccebook </button>
+
+    </main>
+
+    <script>
+        let pressBtn = document.querySelector("pressBtn")
+        pressBtn.addEventListener("click",()=>{
+            console.log("me presionaste")
+        })
+
+
+
+        const irALoginDeFacebook = ()=>{
+            let UrlFacebook = "https://www.facebook.com/login.php"
+            Window.open(UrlFacebook, "_blank")
+        }
+
+    </script>
+    
+</body>
+</html>

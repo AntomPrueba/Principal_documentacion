@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DESARROLLANDOI UN POPUP </title>
+</head>
+
+<style>
+      /* Estilos para el popup */
+      .overlay {
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .popup {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+</style>
+
+<body>
+     <!-- Contenido principal -->
+     <h1 onclick="openPopup()">Contenido principal</h1>
+
+     <!-- Popup oculto -->
+     <div class="overlay" id="overlay">
+         <div class="popup">
+             <h2>Popup</h2>
+             <p onclick="openPopup()">Contenido del popup</p>
+             <button >Abrir</button>
+             <button onclick="closePopup()">Cerrar</button>
+         </div>
+     </div>
+     
+
+
+     <script>
+        // Función para mostrar el popup
+        function openPopup() {
+            var overlay = document.getElementById('overlay');
+            overlay.style.display = 'flex';
+        }
+
+        // Función para cerrar el popup
+        function closePopup() {
+            var overlay = document.getElementById('overlay');
+            overlay.style.display = 'none';
+        }
+    </script>
+</body>
+</html>

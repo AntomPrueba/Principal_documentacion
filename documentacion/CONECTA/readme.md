@@ -1,0 +1,70 @@
+DICTADOR_1     3918
+DICTADOR_2     3919
+DICTADOR_3     3920
+DICTADOR_DTH   3922
+
+ADMINFO
+mollop
+
+
+INTEGRA                        ADMINFO                                         
+no le interesa cooperar        tercero no recibe mensaje
+                               solicitud_de_retiro
+
+      
+
+
+
+EL_CLIENTE_SE_ENCUENTRA_MOLESTO_POR_MAL_SERVICIO_REALIZO_SU_QUEJA_Y_NO_LE_DAN_SOLUCION_HASTA_AHORA
+EL_CLIENTE_SE_ENCUENTRA__MUY_MOLESTO_TIENE_PROBLEMAS_CON_SUS_EQUIPOS_YA_LLAMO_A_ASISTENCIA_TECNICA_Y_LOS_TECNICOS_HASTA_AHORA_NO_PASAN_POR_SU_DOMICILIO
+EL_CLIENTE_SE_ENCUENTRA__MUY_MOLESTO_POR_INCREMENTO_EN_LA_FACTURA
+EL_CLIENTE_PIDE_RETIREN_NUMERO_DE_REFERENCIA_ES_EQUIVOCADO_
+SOLICITARA_DAR_DE_BAJA_EL_SERVICIO
+MOLESTO_EL_CLIENTE_PORQUE_LE_PARECE_IMPRUDENTE_LLAMAR_EN_DIA_DE_DESCANSO_DOMINGO
+
+
+USUARIO_PAGO_EL_DIA_DE_LA_GESTION
+70726211- Persona que paga el servicio
+
+
+
+
+PROBLEMAS_CON_MI_CONEXION_A_INTERNET_POR_FAVOR
+PROBLEMAS_CON_X_LIFE_SE_DESCONECTA_CONTINUAMENTE
+ADMINFO_LENTISIMO
+BAÑO_POR_FAVOR
+
+
+
+
+
+*188#
+
+
+
+
+
+INCIDENCIA_DE_LLAMADAS_CORREOS
+esanabria@conecta.com.bo  
+weguez@conecta.com.bo
+dvillarroel@conecta.com.bo                     
+
+
+INCIDENCIA_DE_LOGEO
+cmendoza@conecta.com.bo
+weguez@conecta.com.bo
+dvillarroel@conecta.com.bo 
+
+
+
+
+
+
+
+
+
+
+
+SALAR    http://192.168.100.24:8000/
+OMNIA    https://dashboards-conecta.omnia.la/login
+

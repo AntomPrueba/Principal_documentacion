@@ -1,0 +1,3 @@
+# TODO SOBRE COMO USAR GOOGLE ANALYTICS
+- VIDEO DE INTRODUCCION
+  https://www.youtube.com/watch?v=Uyoyx6UH7SQ

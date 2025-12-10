@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CARGANDO IMAGEN CON JS</title>
+</head>
+
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }    
+
+    body{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .container{
+        margin: 50px ;
+        width: 400px;
+        padding: 10px;
+        background: rgb(83, 83, 83);
+    }
+
+    .container .container__btn{
+        padding: 10px;
+        width: 80px;
+        background:rgb(43, 43, 43);
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    .container .container__image{
+        width: 80%;
+        height: 250px;
+        margin: 20px auto;
+        background: rgb(4, 2, 25);
+    }
+</style>
+
+
+<body>
+    <div class="container">
+        <button class="container__btn" id="html"> HTML </button>
+        <button class="container__btn" id="css"> CSS </button>
+        <button class="container__btn" id="js"> JS </button>
+
+        <figure class="container__image">
+            <img src="./img/ICONOS/html.png" alt="image" id="image" style="width:100%;height:100%;">
+        </figure>
+    </div>
+
+
+    <script>
+
+        /*FORMA 1
+        let btnHTML = document.getElementById("html")
+        let btnCSS = document.getElementById("css")
+        let btnJS = document.getElementById("js")
+
+        
+        btnHTML.addEventListener("click", ()=>{
+            document.getElementById("image").src = "./img/ICONOS/html.png"
+        })
+        btnCSS.addEventListener("click", ()=>{
+            document.getElementById("image").src = "./img/ICONOS/css.png"
+        })
+        btnJS.addEventListener("click", ()=>{
+            document.getElementById("image").src = "./img/ICONOS/javascript.png"
+        })*/
+        
+
+
+        /*FORMA NUMERO 2
+        let btnHTML = document.getElementById("html")
+        let btnCSS = document.getElementById("css")
+        let btnJS = document.getElementById("js")
+
+        let image = document.getElementById("image")
+
+        btnHTML.addEventListener("click", ()=>{
+            image.src = "./img/ICONOS/html.png"
+        })
+        btnCSS.addEventListener("click", ()=>{
+            image.src = "./img/ICONOS/css.png"
+        })
+        btnJS.addEventListener("click", ()=>{
+            image.src = "./img/ICONOS/javascript.png"
+        })
+        */
+        
+
+        /* FORMA NUMERO 3 */
+        document.addEventListener("click", (e)=>{
+            if (e.target.id === "html"){
+                document.getElementById("image").src = "./img/ICONOS/html.png"
+            }else if(e.target.id === "css"){
+                document.getElementById("image").src = "./img/ICONOS/css.png"
+            }else if(e.target.id === "js"){
+                document.getElementById("image").src = "./img/ICONOS/javascript.png"
+            }
+        })
+        
+        
+
+
+    </script>
+</body>
+</html>
